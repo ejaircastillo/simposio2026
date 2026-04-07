@@ -70,7 +70,7 @@ export function ScheduleSection() {
         </motion.div>
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="grid w-full max-w-md mx-auto grid-cols-2">
+          <TabsList className="grid w-full max-w-sm mx-auto grid-cols-2">
             <TabsTrigger value="0">Jueves 9</TabsTrigger>
             <TabsTrigger value="1">Viernes 10</TabsTrigger>
           </TabsList>
