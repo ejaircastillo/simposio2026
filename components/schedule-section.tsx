@@ -58,7 +58,7 @@ export function ScheduleSection() {
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          viewport={{ once: false, amount: 0.3 }}
+          viewport={{ once: true, amount: 0.1 }}
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 font-[family-name:var(--font-display)] text-sky-800">
@@ -70,7 +70,7 @@ export function ScheduleSection() {
         </motion.div>
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="grid w-full max-w-md mx-auto grid-cols-2">
+          <TabsList className="grid w-full max-w-sm mx-auto grid-cols-2">
             <TabsTrigger value="0">Jueves 9</TabsTrigger>
             <TabsTrigger value="1">Viernes 10</TabsTrigger>
           </TabsList>
@@ -89,7 +89,7 @@ export function ScheduleSection() {
                   }}
                   initial="hidden"
                   whileInView="show"
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.1 }}
                   className="space-y-4"
                 >
                   {day.events.map((event, eventIndex) => (
