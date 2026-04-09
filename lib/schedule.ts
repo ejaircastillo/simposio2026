@@ -79,8 +79,8 @@ export const schedule = [
       },
       {
         time: "16:15",
-        title: "Panel III: El juicio en ausencia y la imprescriptibilidad de los delitos contra la vida",
-        speakers: ["Franco Fiumara (Video)", "Fernando Soto"],
+                title: "Panel III: El juicio en ausencia y el abolicionismo penal, wokismo y enfoque victimológico",
+        speakers: ["Diana Cohen Agrest", "Franco Fiumara (Video)"],
         moderator: "Gustavo Topic",
         type: "panel"
       },
